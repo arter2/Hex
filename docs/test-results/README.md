@@ -6,6 +6,7 @@ run (out of 30), from `tools/playtest/difficulty.js`. Bots are not people: compa
 
 | Date | Commit | Tap tests | Depth reached (random / average / good / combo) | Details |
 |---|---|---|---|---|
+| 2026-12-31 | 315fbf6 | 9 / 18 ⚠ | 16 / 16 / 22 / 27 | [2026-12-31](2026-12-31.md) |
 | 2026-12-30 | 8db0b7d | 9 / 18 ⚠ | 16 / 16 / 22 / 27 | [2026-12-30](2026-12-30.md) |
 | 2026-12-29 | 8ca565b | 7 / 18 ⚠ | 16 / 16 / 22 / 27 | [2026-12-29](2026-12-29.md) |
 | 2026-12-28 | 58ee029 | 9 / 18 ⚠ | 16 / 16 / 22 / 27 | [2026-12-28](2026-12-28.md) |
